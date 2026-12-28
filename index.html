@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramie BD — রামি | Bast fibre guide</title>
+<meta name="description" content="Offline bilingual EN/বাংলা guide to ramie (রামি, Boehmeria nivea) for Bangladesh: source-labelled facts, uses, planner, process checklist, log and quiz.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><div class="wrap">
+<button id="langBtn" type="button">বাংলা</button>
+<h1 id="title">🌿 Ramie BD — রামি</h1>
+<p id="subtitle"></p>
+<nav id="tabs" role="tablist"></nav>
+</div></header>
+<main class="wrap">
+<section id="tab-guide"><div id="facts" class="grid"></div></section>
+<section id="tab-uses" hidden>
+<div class="row"><input type="search" id="useSearch"><select id="useCat" style="width:auto"></select></div>
+<div id="uses" class="grid"></div><p id="useEmpty" class="empty" hidden></p>
+</section>
+<section id="tab-plan" hidden>
+<form id="planForm">
+<label><span id="lArea"></span><input id="area" type="number" step="any" value="33"></label>
+<label><span id="lUnit"></span><select id="unit"></select></label>
+<label><span id="lSpacing"></span><select id="spacing"></select></label>
+<label><span id="lCustom"></span><input id="customClumps" type="number" step="any" value="40000"></label>
+<label><span id="lCuts"></span><input id="cuts" type="number" step="1" value="3"></label>
+<label><span id="lGumLoss"></span><input id="gumLoss" type="number" step="any" value="25"></label>
+<label><span id="lPrice"></span><input id="price" type="number" step="any" min="0"></label>
+<button type="submit" id="planBtn"></button>
+</form>
+<p class="err" id="planErr"></p>
+<div class="result" id="planOut"></div>
+<p class="note" id="planNote"></p>
+<h2 id="degumH"></h2>
+<form id="degumForm">
+<label><span id="lRaw"></span><input id="rawKg" type="number" step="any" value="100"></label>
+<label><span id="lGumPct"></span><input id="gumPct" type="number" step="any" value="25"></label>
+<button type="submit" id="degumBtn"></button>
+</form>
+<p class="err" id="degumErr"></p>
+<div class="result" id="degumOut"></div>
+<h2 id="blendH"></h2>
+<form id="blendForm">
+<label><span id="lBlendTotal"></span><input id="blendTotal" type="number" step="any" value="200"></label>
+<label><span id="lBlendPct"></span><input id="blendPct" type="number" step="any" value="30"></label>
+<button type="submit" id="blendBtn"></button>
+</form>
+<p class="err" id="blendErr"></p>
+<div class="result" id="blendOut"></div>
+</section>
+<section id="tab-process" hidden><div id="process" class="grid"></div><p class="note" id="processNote"></p></section>
+<section id="tab-log" hidden>
+<form id="logForm">
+<label><span id="lLogDate"></span><input id="logDate" type="date" required></label>
+<label><span id="lLogKind"></span><select id="logKind"></select></label>
+<label><span id="lLogKg"></span><input id="logKg" type="number" step="any" required></label>
+<label><span id="lLogNote"></span><input id="logNote" type="text" maxlength="120"></label>
+<button type="submit" id="logBtn"></button>
+</form>
+<p class="err" id="logErr"></p>
+<div class="result" id="logTotals"></div>
+<ul id="logList"></ul><p id="logEmpty" class="empty"></p>
+<h2 id="dataH"></h2>
+<label class="block"><span id="lData"></span><textarea id="importText" rows="5"></textarea></label>
+<div class="row"><button id="exportBtn" type="button"></button><button id="importBtn" type="button"></button></div>
+<p class="err" id="dataErr"></p>
+<label class="block"><span id="lErase"></span><input id="eraseText" type="text"></label>
+<button id="eraseBtn" class="danger" type="button"></button>
+</section>
+<section id="tab-quiz" hidden><div id="quiz"></div></section>
+</main>
+<footer class="wrap" id="footer"></footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
